@@ -1,12 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
+
     <head>
-        <title>Search</title>
+        <title>Advanced Search</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
     </head>
+
     <body>
-        <form action="https://www.google.com/search">
-            <input type="text" name="q">
-            <input type="submit" value="Google Search">
-        </form>
+        
+        <div class="d-flex justify-content-between p-3">
+                <img src="logo.png" alt="Google Search Logo" style="max-width: 20%;">
+                <a href="index.html" class="text-decoration-none">Google Search</a>
+            </div>
+
+            <hr class="w-100 mb-3" style="border-top: 2px solid #dee2e6;">
+
+            <div class="d-flex flex-column justify-content-start ml-4">
+                
+                <div class="h3 text-muted mb-4">Advanced Search</div>
+
+                <form action="https://www.google.com/search" class="w-100" style="max-width: 800px;" method="GET" role="search">
+
+                    <div class="h5 text-muted mb-3">Find pages with</div>
+
+                    <div class="form-group row align-items-center mb-2">
+                        <label for="as_q" class="col-sm-3 col-form-label">All these words:</label>
+                        <div class="col-sm-6">
+                            <input id="as_q" type="text" name="as_q" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="form-group row align-items-center mb-2">
+                        <label for="as_epq" class="col-sm-3 col-form-label">This exact word or phrase:</label>
+                        <div class="col-sm-6">
+                        <input id="as_epq" type="text" name="as_epq" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="form-group row align-items-center mb-2">
+                        <label for="as_oq" class="col-sm-3 col-form-label">Any of these words:</label>
+                        <div class="col-sm-6">
+                            <input id="as_oq" type="text" name="as_oq" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="form-group row align-items-center mb-2">
+                        <label for="as_eq" class="col-sm-3 col-form-label">None of these words:</label>
+                        <div class="col-sm-6">
+                            <input id="as_eq" type="text" name="as_eq" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="form-group row mt-3">
+                        <div class="col-sm-6 offset-sm-3 d-flex justify-content-end">
+                            <button class="btn btn-primary rounded-pill" type="submit">Advanced Search</button>
+                        </div>
+                    </div>
+                </form>
+
+            </div>
+
     </body>
+
 </html>
